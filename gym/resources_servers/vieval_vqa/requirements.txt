@@ -1,0 +1,5 @@
+nemo-gym[dev]
+# vieval from this repository: standard library only, so it adds no dependency. NeMo Gym 0.7.0 drops
+# every line holding "../.." when an installed (wheel) Gym builds this venv; app.py then imports vieval
+# from the checkout it lives in.
+-e ../../..

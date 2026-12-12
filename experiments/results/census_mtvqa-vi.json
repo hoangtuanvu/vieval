@@ -1,0 +1,44 @@
+{
+  "benchmark": "mtvqa-vi",
+  "split": "test",
+  "text_items": 884,
+  "answers": 884,
+  "non_nfc_items": 3,
+  "question_answer_clash": 0,
+  "invalid_syllable_share": 0.11988550260986698,
+  "tone": {
+    "words_with_both_spellings": 0,
+    "items_using_such_a_word": 0,
+    "items_lost": 0,
+    "top_words": []
+  },
+  "iy": {
+    "words_with_both_spellings": 2,
+    "items_using_such_a_word": 11,
+    "items_lost": 2,
+    "top_words": [
+      {
+        "quy": 6,
+        "qui": 1
+      },
+      {
+        "mi": 3,
+        "my": 1
+      }
+    ]
+  },
+  "ceiling_loss": {
+    "tone": 0.0,
+    "iy": 0.0022624434389140274,
+    "nfc": 0.003393665158371041,
+    "any_spelling": 0.0022624434389140274
+  },
+  "examples": {
+    "clash": [],
+    "non_nfc": [
+      "mtvqa-vi/test/VI_211-0",
+      "mtvqa-vi/test/VI_56-1",
+      "mtvqa-vi/test/VI_75-2"
+    ]
+  }
+}

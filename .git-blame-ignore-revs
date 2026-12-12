@@ -1,0 +1,5 @@
+# Mechanical reformatting: `git blame` skips these commits when run with
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# ruff format, the whole repository (before 0.1.0)
+5acd37c36fe6f1c8b56e984b8982305e41c9e0ba

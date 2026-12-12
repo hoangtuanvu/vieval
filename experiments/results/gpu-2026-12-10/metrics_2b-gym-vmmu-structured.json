@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "run": "2b-gym-vmmu-structured",
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "lang": "vi",
+  "started": "2026-12-10T02:55:33+00:00",
+  "finished": "2026-12-10T02:55:48+00:00",
+  "status": "complete",
+  "items": 500,
+  "answered": 500,
+  "errors": 0,
+  "missing": 0,
+  "provenance": {
+    "checked": 1,
+    "changed": []
+  },
+  "benchmarks": [
+    {
+      "benchmark": "vmmu",
+      "title": "VMMU (ViExam), single-question exam images",
+      "items": 500,
+      "answered": 500,
+      "errors": 0,
+      "missing": 0,
+      "status": "complete",
+      "references": "complete",
+      "scored_items": 500,
+      "unscored_items": 0,
+      "left_out": 0,
+      "primary": {
+        "metric": "accuracy",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.282,
+        "official_low": 0.242,
+        "official_high": 0.322,
+        "fair": 0.282,
+        "fair_low": 0.242,
+        "fair_high": 0.322
+      },
+      "ladders": {},
+      "by_task": {
+        "choice": {
+          "n": 500,
+          "scored": 500,
+          "answered": 500,
+          "official": 0.282,
+          "fair": 0.282,
+          "parsed": 1.0,
+          "valid": 0.848
+        }
+      },
+      "language": {
+        "checked": 0,
+        "vi": null,
+        "mixed": null,
+        "en": null,
+        "other_script": null,
+        "foreign_word_share": null,
+        "any_leak": 0.0,
+        "as_asked": null,
+        "as_asked_checked": 0
+      },
+      "diacritic_only_errors": {
+        "count": 0,
+        "of_wrong": 0
+      },
+      "latency": {
+        "p50_s": null,
+        "p95_s": null,
+        "output_tokens_median": 2.0
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0,
+        "invalid": 76,
+        "closed_answered": 500,
+        "parsed": 1.0,
+        "valid": 0.848
+      },
+      "split": "full_vqa"
+    }
+  ]
+}

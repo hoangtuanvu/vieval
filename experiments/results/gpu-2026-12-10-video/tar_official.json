@@ -1,0 +1,989 @@
+{
+  "tool": "experiments/tar_official.py",
+  "rules": "TAR test/evaluate.py (2026-12-07 release), re-implemented; never run",
+  "dataset": "nvidia/PhysicalAI-Traffic-Anomaly-Reasoning, revision 711227fb9e949b0a6b1c9c01860963c430e57bd3",
+  "test_json_sha256": "2a65288ec0af3c177d9dde4825c242b19b71a51f72cd516f79b8f51209cd824d",
+  "bertscore": {
+    "bert_score": "0.3.13",
+    "transformers": "4.57.0",
+    "torch": "2.15.0",
+    "model": "roberta-large"
+  },
+  "results": [
+    {
+      "run": "qwen3-vl-8b-tar-en-test",
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5632911392405063,
+          "vieval_fair": 0.5632911392405063,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.6455696202531646,
+          "vieval_fair": 0.6455696202531646,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2390243230902631,
+          "vieval_fair": 0.2390243230902631,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.3877797455444366,
+          "vieval_fair": 0.32288968766480614
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.31359708214862436,
+          "vieval_fair": 0.2277287296715669
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.28630857842773955,
+          "vieval_fair": 0.39070019722082855
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.24007728771318362,
+          "vieval_fair": 0.357636502664403
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.21351553702467604,
+          "vieval_fair": 0.4044173119662118
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.10340577428217364,
+          "vieval_fair": 0.2738086551828827
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.05416929655524355,
+          "vieval_fair": 0.33933674029978755
+        }
+      },
+      "mean_10": 0.3046738384280011,
+      "leaderboard_9": 0.3119682290210831,
+      "closed_mean": 0.48262836086131133
+    },
+    {
+      "run": "qwen3-vl-4b-tar-en-test",
+      "model": "Qwen/Qwen3-VL-4B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5443037974683544,
+          "vieval_fair": 0.5443037974683544,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.5443037974683544,
+          "vieval_fair": 0.5443037974683544,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2015114142558286,
+          "vieval_fair": 0.2015114142558286,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.36393386243453507,
+          "vieval_fair": 0.30669236007401246
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.37291015081013307,
+          "vieval_fair": 0.24882798152197014
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2901765345065277,
+          "vieval_fair": 0.39302806185186967
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.22856441243917128,
+          "vieval_fair": 0.3666662017438314
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.22241685548915138,
+          "vieval_fair": 0.4147739421819247
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.04926193797890144,
+          "vieval_fair": 0.183985491931943
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.07957489655612485,
+          "vieval_fair": 0.3461299221560349
+        }
+      },
+      "mean_10": 0.2896957659407082,
+      "leaderboard_9": 0.2994940272390282,
+      "closed_mean": 0.4300396697308458
+    },
+    {
+      "run": "qwen3-vl-2b-tar-en-test",
+      "model": "Qwen/Qwen3-VL-2B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5253164556962026,
+          "vieval_fair": 0.5253164556962026,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.4936708860759494,
+          "vieval_fair": 0.4936708860759494,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.20795531458551225,
+          "vieval_fair": 0.20795531458551225,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.3517798140108633,
+          "vieval_fair": 0.2935769714596955
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.664810206693939,
+          "vieval_fair": 0.6109098406200332
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.21898656031647343,
+          "vieval_fair": 0.34022837245730514
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2050062734869462,
+          "vieval_fair": 0.33113698581766143
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.23205568933788734,
+          "vieval_fair": 0.4176620162759026
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": -0.10816336701376529,
+          "vieval_fair": 0.1571537917815932
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.03250597055435558,
+          "vieval_fair": 0.28815934718301023
+        }
+      },
+      "mean_10": 0.28239238037443637,
+      "leaderboard_9": 0.2906631654620946,
+      "closed_mean": 0.40898088545255473
+    },
+    {
+      "run": "cosmos3-edge-tar-en-test",
+      "model": "nvidia/Cosmos3-Edge",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5253164556962026,
+          "vieval_fair": 0.5253164556962026,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.6835443037974683,
+          "vieval_fair": 0.6835443037974683,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.14943028626577387,
+          "vieval_fair": 0.14943028626577387,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.4253899066154904,
+          "vieval_fair": 0.24223555524008014
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.3261549518553428,
+          "vieval_fair": 0.333365445383575
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2699773870172757,
+          "vieval_fair": 0.2826836065936162
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.10855382898545388,
+          "vieval_fair": 0.18784993876907927
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.19973390049572232,
+          "vieval_fair": 0.2949515687638938
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.19525285131191905,
+          "vieval_fair": 0.21947151865325132
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.10410948708075794,
+          "vieval_fair": 0.2552561466496872
+        }
+      },
+      "mean_10": 0.29874633591214067,
+      "leaderboard_9": 0.3153370080950703,
+      "closed_mean": 0.4527636819198149
+    },
+    {
+      "run": "qwen3-vl-4b-tar-en-test-base64",
+      "model": "Qwen/Qwen3-VL-4B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5443037974683544,
+          "vieval_fair": 0.5443037974683544,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.5443037974683544,
+          "vieval_fair": 0.5443037974683544,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.19833669354946232,
+          "vieval_fair": 0.19833669354946232,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.3649025051559828,
+          "vieval_fair": 0.30602366670247616
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.3705116925596059,
+          "vieval_fair": 0.24821027509032867
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2898875980909112,
+          "vieval_fair": 0.3846081279108784
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.22917106860800635,
+          "vieval_fair": 0.3669836429480584
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.22117812884382054,
+          "vieval_fair": 0.4122177042848918
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.06295971720939196,
+          "vieval_fair": 0.19242516313041763
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.07957508857509334,
+          "vieval_fair": 0.34575921252284386
+        }
+      },
+      "mean_10": 0.2905130087528983,
+      "leaderboard_9": 0.30075482155328015,
+      "closed_mean": 0.4289814294953904
+    },
+    {
+      "run": "qwen3-vl-4b-tar-en-test-http",
+      "model": "Qwen/Qwen3-VL-4B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5443037974683544,
+          "vieval_fair": 0.5443037974683544,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.5443037974683544,
+          "vieval_fair": 0.5443037974683544,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.19729200497312818,
+          "vieval_fair": 0.19729200497312818,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.36301812699323965,
+          "vieval_fair": 0.3041059489000257
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.3720353444731688,
+          "vieval_fair": 0.24871106791561146
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.29066730870664875,
+          "vieval_fair": 0.388213976364886
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2249000749633282,
+          "vieval_fair": 0.36319668787767284
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.22122294785855692,
+          "vieval_fair": 0.4143630993718596
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.06122590164076301,
+          "vieval_fair": 0.18736391588970233
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.07537686900689584,
+          "vieval_fair": 0.34137647587379855
+        }
+      },
+      "mean_10": 0.28943461735524384,
+      "leaderboard_9": 0.29967268539770114,
+      "closed_mean": 0.4286331999699457
+    },
+    {
+      "run": "qwen3-vl-2b-tar-en-test-gym",
+      "model": "Qwen/Qwen3-VL-2B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5253164556962026,
+          "vieval_fair": 0.5253164556962026,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.4936708860759494,
+          "vieval_fair": 0.4936708860759494,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.20343416365666192,
+          "vieval_fair": 0.20343416365666192,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.35467863928444116,
+          "vieval_fair": 0.29750430608188083
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.664810206693939,
+          "vieval_fair": 0.6109098406200332
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.22480604438040452,
+          "vieval_fair": 0.34777852634057455
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.21110345847621748,
+          "vieval_fair": 0.3378622449767276
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2358804707285724,
+          "vieval_fair": 0.4191665456159551
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": -0.10854264914612227,
+          "vieval_fair": 0.14751065779464376
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.023701656267895728,
+          "vieval_fair": 0.27980685225783664
+        }
+      },
+      "mean_10": 0.2828859332114162,
+      "leaderboard_9": 0.2917139076063889,
+      "closed_mean": 0.40747383514293795
+    },
+    {
+      "run": "qwen3-vl-2b-tar-en-test-none",
+      "model": "Qwen/Qwen3-VL-2B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5253164556962026,
+          "vieval_fair": 0.5253164556962026,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.4936708860759494,
+          "vieval_fair": 0.4936708860759494,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.20770738926729992,
+          "vieval_fair": 0.20244897434914044,
+          "tar_skipped": 2,
+          "disagree": 2
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.35599308115830997,
+          "vieval_fair": 0.29597172076897577
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.664810206693939,
+          "vieval_fair": 0.6109098406200332
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.21480631190528976,
+          "vieval_fair": 0.33964002044763114
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.19050816616302804,
+          "vieval_fair": 0.3232468697953017
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.23367589429209504,
+          "vieval_fair": 0.41800216455959194
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": -0.1360492548799213,
+          "vieval_fair": 0.14143580355435262
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.02746922791570048,
+          "vieval_fair": 0.28747861219851706
+        }
+      },
+      "mean_10": 0.27779083642878927,
+      "leaderboard_9": 0.28557788611339924,
+      "closed_mean": 0.40889824367981725
+    },
+    {
+      "run": "qwen3-vl-4b-tar-en-test-repeat",
+      "model": "Qwen/Qwen3-VL-4B-Instruct",
+      "benchmark": "tar-en-test-scored",
+      "split": "test",
+      "tasks": {
+        "bcq": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.5506329113924051,
+          "vieval_fair": 0.5506329113924051,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.5443037974683544,
+          "vieval_fair": 0.5443037974683544,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.20183393470493133,
+          "vieval_fair": 0.20183393470493133,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 160,
+          "answered": 158,
+          "tar": 0.36485565986625756,
+          "vieval_fair": 0.30555646795092545
+        },
+        "mcq_openended": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.37658381518683853,
+          "vieval_fair": 0.25284967865054253
+        },
+        "open_qa": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2909299264296512,
+          "vieval_fair": 0.389178410390138
+        },
+        "causal_linkage": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.22730293077758595,
+          "vieval_fair": 0.36685531286093775
+        },
+        "scene_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.2208860675933995,
+          "vieval_fair": 0.41315897161331383
+        },
+        "temporal_description": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.028082943474284455,
+          "vieval_fair": 0.17086917211694563
+        },
+        "video_summarization": {
+          "items": 80,
+          "answered": 79,
+          "tar": 0.07586552010689968,
+          "vieval_fair": 0.34056176810655747
+        }
+      },
+      "mean_10": 0.28812775070006075,
+      "leaderboard_9": 0.29771595247729743,
+      "closed_mean": 0.43225688118856365
+    },
+    {
+      "run": "qwen3-vl-8b-tar-en-dev",
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "benchmark": "tar-en-dev",
+      "split": "dev",
+      "tasks": {
+        "bcq": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.785,
+          "vieval_fair": 0.785,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.9,
+          "vieval_fair": 0.9,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.46198051990728944,
+          "vieval_fair": 0.46198051990728944,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.4239071833342314,
+          "vieval_fair": 0.3434935328093324
+        },
+        "mcq_openended": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.425090164989233,
+          "vieval_fair": 0.32314456530323804
+        },
+        "open_qa": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.23460194817278535,
+          "vieval_fair": 0.33930446600047703
+        },
+        "causal_linkage": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.28313355684280395,
+          "vieval_fair": 0.38181696855763453
+        },
+        "scene_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.19401049657259137,
+          "vieval_fair": 0.3847459367331305
+        },
+        "temporal_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.1760744557704311,
+          "vieval_fair": 0.32748796071613306
+        },
+        "video_summarization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.05865226668305695,
+          "vieval_fair": 0.3078865723790244
+        }
+      },
+      "mean_10": 0.3942450592272423,
+      "leaderboard_9": 0.3867188969294592,
+      "closed_mean": 0.7156601733024298
+    },
+    {
+      "run": "qwen3-vl-4b-tar-en-dev",
+      "model": "Qwen/Qwen3-VL-4B-Instruct",
+      "benchmark": "tar-en-dev",
+      "split": "dev",
+      "tasks": {
+        "bcq": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.76,
+          "vieval_fair": 0.76,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.91,
+          "vieval_fair": 0.91,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.41071236758348223,
+          "vieval_fair": 0.41071236758348223,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.38842096395790576,
+          "vieval_fair": 0.31324663441781775
+        },
+        "mcq_openended": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.5290531621873379,
+          "vieval_fair": 0.42680954342055893
+        },
+        "open_qa": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.2619695555046201,
+          "vieval_fair": 0.35398802818078745
+        },
+        "causal_linkage": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.24018348552286625,
+          "vieval_fair": 0.37014143559705054
+        },
+        "scene_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.19517334983684123,
+          "vieval_fair": 0.3746847148825943
+        },
+        "temporal_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.1773073269147426,
+          "vieval_fair": 0.3094809879002152
+        },
+        "video_summarization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.09971869177825284,
+          "vieval_fair": 0.3220457156045964
+        }
+      },
+      "mean_10": 0.39725389032860486,
+      "leaderboard_9": 0.39575850396695184,
+      "closed_mean": 0.6935707891944941
+    },
+    {
+      "run": "qwen3-vl-2b-tar-en-dev",
+      "model": "Qwen/Qwen3-VL-2B-Instruct",
+      "benchmark": "tar-en-dev",
+      "split": "dev",
+      "tasks": {
+        "bcq": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.685,
+          "vieval_fair": 0.685,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.76,
+          "vieval_fair": 0.76,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.43624767550992727,
+          "vieval_fair": 0.43624767550992727,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.0691644983747392,
+          "vieval_fair": 0.0958798779010555
+        },
+        "mcq_openended": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.6951405349373817,
+          "vieval_fair": 0.5982987889420448
+        },
+        "open_qa": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.25384051984176037,
+          "vieval_fair": 0.3492073591215382
+        },
+        "causal_linkage": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.19281116195954381,
+          "vieval_fair": 0.32511101299491246
+        },
+        "scene_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.2405652569234371,
+          "vieval_fair": 0.39527360598739636
+        },
+        "temporal_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.09475440036505461,
+          "vieval_fair": 0.2588562726348767
+        },
+        "video_summarization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.12498546006623655,
+          "vieval_fair": 0.31658137629171224
+        }
+      },
+      "mean_10": 0.35525095079780805,
+      "leaderboard_9": 0.3462513147186837,
+      "closed_mean": 0.6270825585033091
+    },
+    {
+      "run": "cosmos3-edge-tar-en-dev",
+      "model": "nvidia/Cosmos3-Edge",
+      "benchmark": "tar-en-dev",
+      "split": "dev",
+      "tasks": {
+        "bcq": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.75,
+          "vieval_fair": 0.75,
+          "disagree": 0
+        },
+        "mcq": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.79,
+          "vieval_fair": 0.79,
+          "disagree": 0
+        },
+        "temporal_localization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.3521860404249482,
+          "vieval_fair": 0.3521860404249482,
+          "tar_skipped": 0,
+          "disagree": 0
+        },
+        "bcq_openended": {
+          "items": 200,
+          "answered": 200,
+          "tar": 0.42792518897447734,
+          "vieval_fair": 0.28834474764566437
+        },
+        "mcq_openended": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.24893330946797504,
+          "vieval_fair": 0.2542048480191878
+        },
+        "open_qa": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.30779296040534976,
+          "vieval_fair": 0.30690793284091383
+        },
+        "causal_linkage": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.13733777014072984,
+          "vieval_fair": 0.20525504042888193
+        },
+        "scene_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.22150561898946763,
+          "vieval_fair": 0.3087537618278903
+        },
+        "temporal_description": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.24449943915009498,
+          "vieval_fair": 0.2533690951992126
+        },
+        "video_summarization": {
+          "items": 100,
+          "answered": 100,
+          "tar": 0.15213387567084283,
+          "vieval_fair": 0.28308654624461627
+        }
+      },
+      "mean_10": 0.3632314203223886,
+      "leaderboard_9": 0.36445868475543747,
+      "closed_mean": 0.6307286801416494
+    }
+  ]
+}

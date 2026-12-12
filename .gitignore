@@ -1,0 +1,26 @@
+# Benchmarks, runs and bundles can hold licensed or partner data: never commit them.
+/bench/
+/runs/
+/demo-out/
+# the teasers' MP4s and key frames (docs/teaser/build_teasers.py); the README's PNGs and GIFs are committed
+/docs/teaser/out/
+/work/
+*.tar.gz
+review*.csv
+# deploy/compose.yaml's runs, benchmarks and secrets (a token, a TLS key): never commit them
+/deploy/runs/
+/deploy/bench/
+/deploy/secrets/
+# Python, and what CI's checks write
+__pycache__/
+.coverage
+coverage.xml
+junit.xml
+.mypy_cache/
+.ruff_cache/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/

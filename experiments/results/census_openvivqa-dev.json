@@ -1,0 +1,75 @@
+{
+  "benchmark": "openvivqa-dev",
+  "split": "dev",
+  "text_items": 3545,
+  "answers": 3545,
+  "non_nfc_items": 81,
+  "question_answer_clash": 0,
+  "invalid_syllable_share": 0.02342364633593138,
+  "tone": {
+    "words_with_both_spellings": 4,
+    "items_using_such_a_word": 62,
+    "items_lost": 9,
+    "top_words": [
+      {
+        "hóa": 26,
+        "hoá": 1
+      },
+      {
+        "hòa": 15,
+        "hoà": 2
+      },
+      {
+        "tòa": 9,
+        "toà": 3
+      },
+      {
+        "khóa": 3,
+        "khoá": 3
+      }
+    ]
+  },
+  "iy": {
+    "words_with_both_spellings": 7,
+    "items_using_such_a_word": 105,
+    "items_lost": 14,
+    "top_words": [
+      {
+        "ty": 40,
+        "ti": 1
+      },
+      {
+        "mì": 16,
+        "mỳ": 3
+      },
+      {
+        "sỹ": 10,
+        "sĩ": 6
+      },
+      {
+        "mỹ": 11,
+        "mĩ": 1
+      },
+      {
+        "kỳ": 7,
+        "kì": 1
+      }
+    ]
+  },
+  "ceiling_loss": {
+    "tone": 0.002538787023977433,
+    "iy": 0.0039492242595204514,
+    "nfc": 0.022849083215796897,
+    "any_spelling": 0.006488011283497884
+  },
+  "examples": {
+    "clash": [],
+    "non_nfc": [
+      "openvivqa-dev/dev/6006",
+      "openvivqa-dev/dev/9769",
+      "openvivqa-dev/dev/21010",
+      "openvivqa-dev/dev/493",
+      "openvivqa-dev/dev/3768"
+    ]
+  }
+}

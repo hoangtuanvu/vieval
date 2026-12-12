@@ -1,0 +1,323 @@
+{
+  "run": "lfm3-vl-2b-r2",
+  "model": "LiquidAI/LFM3-VL-2B",
+  "lang": "vi",
+  "started": "2026-12-09T14:24:12+00:00",
+  "finished": "2026-12-09T14:28:08+00:00",
+  "benchmarks": [
+    {
+      "benchmark": "mtvqa-vi",
+      "title": "MTVQA, Vietnamese test subset",
+      "items": 500,
+      "answered": 500,
+      "errors": 0,
+      "missing": 0,
+      "primary": {
+        "metric": "substring",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.244,
+        "official_low": 0.206,
+        "official_high": 0.282,
+        "fair": 0.294,
+        "fair_low": 0.256,
+        "fair_high": 0.334
+      },
+      "ladders": {
+        "anls": {
+          "raw": 0.44627942420993144,
+          "nfc": 0.44638198831249554,
+          "basic": 0.4690037330519937,
+          "tone": 0.4690037330519937,
+          "iy": 0.4690037330519937,
+          "number": 0.46936282396108464,
+          "fold": 0.48429404331134096
+        },
+        "exact": {
+          "raw": 0.236,
+          "nfc": 0.236,
+          "basic": 0.286,
+          "tone": 0.286,
+          "iy": 0.286,
+          "number": 0.288,
+          "fold": 0.346
+        },
+        "f1": {
+          "raw": 0.42019601180402333,
+          "nfc": 0.42019601180402333,
+          "basic": 0.4948729526652173,
+          "tone": 0.4948729526652173,
+          "iy": 0.4948729526652173,
+          "number": 0.49720628599855066,
+          "fold": 0.537115168233825
+        },
+        "substring": {
+          "raw": 0.242,
+          "nfc": 0.242,
+          "basic": 0.292,
+          "tone": 0.292,
+          "iy": 0.292,
+          "number": 0.294,
+          "fold": 0.352
+        }
+      },
+      "by_task": {
+        "short": {
+          "n": 500,
+          "official": 0.244,
+          "fair": 0.294,
+          "parsed": null
+        }
+      },
+      "language": {
+        "checked": 328,
+        "vi": 0.7987804878048781,
+        "mixed": 0.0,
+        "en": 0.009146341463414634,
+        "other_script": 0.0,
+        "foreign_word_share": 0.0067868902439024385,
+        "any_leak": 0.0
+      },
+      "diacritic_only_errors": {
+        "count": 29,
+        "of_wrong": 353
+      },
+      "latency": {
+        "p50_s": 0.89,
+        "p95_s": 3.009,
+        "output_tokens_median": 6.0
+      },
+      "format": {
+        "cut_by_max_tokens": 1,
+        "not_compliant": 0,
+        "unparsed": 0
+      },
+      "split": "test"
+    },
+    {
+      "benchmark": "viinfographicvqa",
+      "title": "ViInfographicVQA (single image, test)",
+      "items": 500,
+      "answered": 500,
+      "errors": 0,
+      "missing": 0,
+      "primary": {
+        "metric": "anls",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.5891071946907817,
+        "official_low": 0.549799229919263,
+        "official_high": 0.6285742307118528,
+        "fair": 0.5283756787702003,
+        "fair_low": 0.4880028070772271,
+        "fair_high": 0.5697736145158154
+      },
+      "ladders": {
+        "anls": {
+          "raw": 0.4518352756733903,
+          "nfc": 0.4518352756733903,
+          "basic": 0.5274302605974753,
+          "tone": 0.5276484060429276,
+          "iy": 0.5276484060429276,
+          "number": 0.5283756787702003,
+          "fold": 0.5367182926023544
+        },
+        "exact": {
+          "raw": 0.16,
+          "nfc": 0.16,
+          "basic": 0.418,
+          "tone": 0.418,
+          "iy": 0.418,
+          "number": 0.422,
+          "fold": 0.444
+        },
+        "f1": {
+          "raw": 0.34160526157668747,
+          "nfc": 0.34160526157668747,
+          "basic": 0.5909980698566785,
+          "tone": 0.591511297369906,
+          "iy": 0.5916492284043888,
+          "number": 0.5970128647680251,
+          "fold": 0.6091693096979335
+        },
+        "substring": {
+          "raw": 0.18,
+          "nfc": 0.18,
+          "basic": 0.448,
+          "tone": 0.448,
+          "iy": 0.448,
+          "number": 0.454,
+          "fold": 0.484
+        }
+      },
+      "by_task": {
+        "short": {
+          "n": 500,
+          "official": 0.5891071946907817,
+          "fair": 0.5283756787702003,
+          "parsed": null
+        }
+      },
+      "language": {
+        "checked": 278,
+        "vi": 0.8525179856115108,
+        "mixed": 0.0,
+        "en": 0.007194244604316547,
+        "other_script": 0.0,
+        "foreign_word_share": 0.00025683453237410075,
+        "any_leak": 0.0
+      },
+      "diacritic_only_errors": {
+        "count": 11,
+        "of_wrong": 289
+      },
+      "latency": {
+        "p50_s": 0.694,
+        "p95_s": 2.569,
+        "output_tokens_median": 5.0
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0
+      },
+      "split": "single_test"
+    },
+    {
+      "benchmark": "vmmu",
+      "title": "VMMU (ViExam), single-question exam images",
+      "items": 500,
+      "answered": 500,
+      "errors": 0,
+      "missing": 0,
+      "primary": {
+        "metric": "accuracy",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.262,
+        "official_low": 0.224,
+        "official_high": 0.3,
+        "fair": 0.262,
+        "fair_low": 0.224,
+        "fair_high": 0.3
+      },
+      "ladders": {},
+      "by_task": {
+        "choice": {
+          "n": 500,
+          "official": 0.262,
+          "fair": 0.262,
+          "parsed": 1.0
+        }
+      },
+      "language": {
+        "checked": 0,
+        "vi": null,
+        "mixed": null,
+        "en": null,
+        "other_script": null,
+        "foreign_word_share": null,
+        "any_leak": 0.0
+      },
+      "diacritic_only_errors": {
+        "count": 0,
+        "of_wrong": 0
+      },
+      "latency": {
+        "p50_s": 0.721,
+        "p95_s": 1.412,
+        "output_tokens_median": 2.0
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0
+      },
+      "split": "full_vqa"
+    },
+    {
+      "benchmark": "openvivqa-dev",
+      "title": "OpenViVQA (dev; test answers withheld)",
+      "items": 500,
+      "answered": 500,
+      "errors": 0,
+      "missing": 0,
+      "primary": {
+        "metric": "f1",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.4251726915229214,
+        "official_low": 0.3998822791791762,
+        "official_high": 0.4511112065549974,
+        "fair": 0.4252233244343138,
+        "fair_low": 0.3998822791791762,
+        "fair_high": 0.4511112065549974
+      },
+      "ladders": {
+        "contains": {
+          "raw": 0.018,
+          "nfc": 0.018,
+          "basic": 0.136,
+          "tone": 0.136,
+          "iy": 0.136,
+          "number": 0.136,
+          "fold": 0.162
+        },
+        "exact": {
+          "raw": 0.0,
+          "nfc": 0.0,
+          "basic": 0.034,
+          "tone": 0.034,
+          "iy": 0.034,
+          "number": 0.034,
+          "fold": 0.038
+        },
+        "f1": {
+          "raw": 0.28691965469106795,
+          "nfc": 0.28766866156654536,
+          "basic": 0.4251726915229214,
+          "tone": 0.4251726915229214,
+          "iy": 0.4252233244343138,
+          "number": 0.4252233244343138,
+          "fold": 0.4439619716524175
+        }
+      },
+      "bleu": {
+        "basic": 0.1254343337933538,
+        "number": 0.125456615406062
+      },
+      "by_task": {
+        "open": {
+          "n": 500,
+          "official": 0.4251726915229214,
+          "fair": 0.4252233244343138,
+          "parsed": null
+        }
+      },
+      "language": {
+        "checked": 473,
+        "vi": 0.9936575052854123,
+        "mixed": 0.0,
+        "en": 0.0,
+        "other_script": 0.0,
+        "foreign_word_share": 0.0014936575052854127,
+        "any_leak": 0.002
+      },
+      "diacritic_only_errors": {
+        "count": 2,
+        "of_wrong": 482
+      },
+      "latency": {
+        "p50_s": 0.402,
+        "p95_s": 2.552,
+        "output_tokens_median": 16.5
+      },
+      "format": {
+        "cut_by_max_tokens": 33,
+        "not_compliant": 0,
+        "unparsed": 0
+      },
+      "split": "dev"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "built_by": "docs/teaser/build_teasers.py",
+ "vieval": "0.1.0",
+ "commit": "37c6c51+changes",
+ "data": "vieval demo, run by the builder: invented benchmarks and the simulated model's two checkpoints",
+ "showcase": {
+  "item": "demo-scene-text/test/0007",
+  "run": "round-0",
+  "question": "Biển quảng cáo mời gọi điều gì?",
+  "reference": "Sống khoẻ mỗi ngày",
+  "answer": "Sống khỏe mỗi ngày",
+  "answer_without_diacritics": "Song khoe moi ngay",
+  "official": 0.0,
+  "fair": 1.0,
+  "without_diacritics": {
+   "official": 0.0,
+   "fair": 0.0
+  },
+  "ladder": [
+   {
+    "rung": "raw",
+    "exact": 0.0
+   },
+   {
+    "rung": "nfc",
+    "exact": 0.0
+   },
+   {
+    "rung": "basic",
+    "exact": 0.0
+   },
+   {
+    "rung": "tone",
+    "exact": 1.0
+   }
+  ]
+ },
+ "facts": [
+  {
+   "shown": "0",
+   "what": "official score of round-0's answer to demo-scene-text/test/0007",
+   "source": "vieval.score.score_item, as the run's scores.jsonl has it",
+   "value": 0.0
+  },
+  {
+   "shown": "1",
+   "what": "fair score of round-0's answer to demo-scene-text/test/0007",
+   "source": "vieval.score.score_item, as the run's scores.jsonl has it",
+   "value": 1.0
+  },
+  {
+   "shown": "0",
+   "what": "official score of that answer without its diacritics",
+   "source": "vieval.score.score_item on vieval.sim.strip_diacritics(answer)",
+   "value": 0.0
+  },
+  {
+   "shown": "0",
+   "what": "fair score of that answer without its diacritics",
+   "source": "vieval.score.score_item on vieval.sim.strip_diacritics(answer)",
+   "value": 0.0
+  },
+  {
+   "shown": "0.1.0",
+   "what": "vieval's version",
+   "source": "vieval.__version__",
+   "value": "0.1.0"
+  },
+  {
+   "shown": "raw",
+   "what": "exact match at the raw rung of the ladder",
+   "source": "score_item's ladder",
+   "value": 0.0
+  },
+  {
+   "shown": "+NFC",
+   "what": "exact match at the nfc rung of the ladder",
+   "source": "score_item's ladder",
+   "value": 0.0
+  },
+  {
+   "shown": "+basic",
+   "what": "exact match at the basic rung of the ladder",
+   "source": "score_item's ladder",
+   "value": 0.0
+  },
+  {
+   "shown": "+tone",
+   "what": "exact match at the tone rung of the ladder",
+   "source": "score_item's ladder",
+   "value": 1.0
+  }
+ ],
+ "pages": {
+  "lead": "#/",
+  "run": "#/run/round-0",
+  "review": "#/review/round-0?bench=demo-scene-text&i=1",
+  "reviewed": "#/review/round-0?bench=demo-scene-text&i=1",
+  "compare": "#/compare/round-0/round-1"
+ },
+ "files": [
+  "anim-1.gif",
+  "anim-2.gif",
+  "teaser-1.png",
+  "teaser-2.png"
+ ]
+}

@@ -1,0 +1,61 @@
+# vieval's web app with Docker Compose: TLS in vieval itself, the token and the certificate as secrets, a
+# read-only container without capabilities. From the repository root:
+#
+#   uv build --out-dir dist
+#   mkdir -p deploy/runs deploy/bench deploy/secrets         # put benchmark folders in deploy/bench
+#   python3 -c "import secrets; print(secrets.token_urlsafe(32))" > deploy/secrets/token
+#   cp cert.pem key.pem deploy/secrets/                        # your site's certificate for this host
+#   sudo chown -R 10001:10001 deploy/runs deploy/secrets && sudo chmod 0400 deploy/secrets/*
+#   docker compose -f deploy/compose.yaml up -d --build
+#
+# The container runs as uid 10001, which must own runs/ and read the secrets: Compose mounts secret files
+# as they are on the host. Air gap: `docker load` an image built on the connected side, then
+# `docker compose -f deploy/compose.yaml up -d --no-build`. Behind a reverse proxy that terminates TLS,
+# drop the --tls-* arguments and the two cert secrets, add --insecure-http, and publish the port on
+# 127.0.0.1 only (docs/reverse-proxy.md).
+name: vieval
+
+services:
+  vieval:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: vieval:0.1.0                # this release's version: CONTRIBUTING.md's release checklist
+    # A run folder's lock names its host. A fixed hostname lets a recreated container (an image update,
+    # an OOM kill) take over the lock its killed predecessor left. One vieval server per runs folder.
+    hostname: vieval
+    command: ["--runs", "/data/runs", "--bench", "/data/bench", "--host", "0.0.0.0", "--port", "8765",
+              "--token-file", "/run/secrets/vieval_token",
+              "--tls-cert", "/run/secrets/vieval_tls_cert", "--tls-key", "/run/secrets/vieval_tls_key",
+              "--log-format", "json", "--resume-jobs"]
+    ports:
+      - "8765:8765"
+    volumes:
+      - ./runs:/data/runs
+      - ./bench:/data/bench:ro
+    secrets:
+      - vieval_token
+      - vieval_tls_cert
+      - vieval_tls_key
+    # environment:                     # the keys of endpoints registered with --endpoints, if any
+    #   HOSTED_API_KEY: ${HOSTED_API_KEY}
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    # serve stops its jobs on SIGTERM and exits within about 20 s; the health check is the image's.
+    stop_signal: SIGTERM
+    stop_grace_period: 30s
+    restart: unless-stopped
+    pids_limit: 256
+    mem_limit: 4g
+
+secrets:
+  vieval_token:
+    file: ./secrets/token
+  vieval_tls_cert:
+    file: ./secrets/cert.pem
+  vieval_tls_key:
+    file: ./secrets/key.pem

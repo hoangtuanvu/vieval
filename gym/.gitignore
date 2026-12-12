@@ -1,0 +1,12 @@
+# What NeMo Gym writes when its commands run from gym/: never commit it. Built-in servers (simple_agent,
+# vllm_model, legacy_agent) get their venvs here too, under responses_api_agents/ and the like.
+/cache/
+/results/
+/outputs/
+.venv/
+*.setup.lock
+# Prepared benchmark rows are real dataset items (and local file paths): prepare.py makes them at run
+# time. Only the synthetic examples are committed.
+/benchmarks/*/data/*
+!/benchmarks/*/data/example.jsonl
+/resources_servers/*/data/*_metrics.json

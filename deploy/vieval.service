@@ -1,0 +1,71 @@
+# vieval's web app as a hardened systemd service. docs/operations.md walks through the install:
+#
+#   useradd --system --no-create-home --shell /usr/sbin/nologin vieval
+#   python3 -m venv /opt/vieval/venv && /opt/vieval/venv/bin/pip install --no-index --no-deps vieval-*.whl
+#   install -d -o vieval -g vieval -m 0750 /srv/vieval/runs        # the only folder the service writes
+#   install -d -m 0755 /srv/vieval/bench                           # benchmark folders, read-only to it
+#   install -o root -g root -m 0600 deploy/vieval.env.example /etc/vieval/vieval.env   # then set the token
+#   install -m 0644 deploy/vieval.service /etc/systemd/system/ && systemctl daemon-reload
+#   systemctl enable --now vieval
+#
+# The certificate and key: /etc/vieval/tls/, the key readable by the vieval group only (0640 root:vieval).
+# Behind a reverse proxy that terminates TLS, bind 127.0.0.1 and drop --tls-* (docs/reverse-proxy.md).
+
+[Unit]
+Description=vieval: the web app over Vietnamese VLM evaluation runs
+Documentation=file:///opt/vieval/docs/operations.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=vieval
+Group=vieval
+# VIEVAL_TOKEN=... and nothing else secret: a root-owned file of mode 0600, which systemd reads before it
+# drops to User= (`systemctl show` does not print its contents). The token never appears on the command line.
+EnvironmentFile=/etc/vieval/vieval.env
+ExecStart=/opt/vieval/venv/bin/vieval serve --runs /srv/vieval/runs --bench /srv/vieval/bench \
+    --host 0.0.0.0 --port 8765 --tls-cert /etc/vieval/tls/cert.pem --tls-key /etc/vieval/tls/key.pem \
+    --log-format json --resume-jobs
+# serve stops its jobs on SIGTERM (each marked interrupted, its files whole) and exits 0 within about 20 s;
+# the main process alone gets the signal, and anything left after TimeoutStopSec is killed.
+KillSignal=SIGTERM
+KillMode=mixed
+TimeoutStopSec=45
+Restart=on-failure
+RestartSec=5
+UMask=0027
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+# What the process may touch: the runs folder, and nothing else of the file system.
+ProtectSystem=strict
+ReadWritePaths=/srv/vieval/runs
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+# CPython writes no executable memory unless its experimental JIT is on: drop this line for such a build.
+MemoryDenyWriteExecute=yes
+RemoveIPC=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged
+SystemCallErrorNumber=EPERM
+
+[Install]
+WantedBy=multi-user.target

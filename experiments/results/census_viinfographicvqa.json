@@ -1,0 +1,59 @@
+{
+  "benchmark": "viinfographicvqa",
+  "split": "single_test",
+  "text_items": 1374,
+  "answers": 1374,
+  "non_nfc_items": 0,
+  "question_answer_clash": 1,
+  "invalid_syllable_share": 0.07822580645161291,
+  "tone": {
+    "words_with_both_spellings": 3,
+    "items_using_such_a_word": 41,
+    "items_lost": 21,
+    "top_words": [
+      {
+        "hoá": 20,
+        "hóa": 18
+      },
+      {
+        "hòa": 2,
+        "hoà": 2
+      },
+      {
+        "uỷ": 1,
+        "ủy": 1
+      }
+    ]
+  },
+  "iy": {
+    "words_with_both_spellings": 2,
+    "items_using_such_a_word": 24,
+    "items_lost": 2,
+    "top_words": [
+      {
+        "tỷ": 18,
+        "tỉ": 1
+      },
+      {
+        "sĩ": 4,
+        "sỹ": 1
+      }
+    ]
+  },
+  "ceiling_loss": {
+    "tone": 0.015283842794759825,
+    "iy": 0.001455604075691412,
+    "nfc": 0.0,
+    "any_spelling": 0.016739446870451237
+  },
+  "examples": {
+    "clash": [
+      {
+        "id": "viinfographicvqa/single_test/3292",
+        "question_word": "tỷ",
+        "answer_word": "tỉ"
+      }
+    ],
+    "non_nfc": []
+  }
+}

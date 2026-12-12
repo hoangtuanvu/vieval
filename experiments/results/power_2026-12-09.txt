@@ -1,0 +1,7 @@
+set                                       items  ±95% (one run)  detectable change, paired
+MTVQA, Vietnamese test subset               884            3.3      3.0 (10% disagree)   4.7 (25%)
+ViInfographicVQA (single image, test)      1374            2.6      2.4 (10% disagree)   3.8 (25%)
+VMMU (ViExam), single-question exam images   2523            2.0      1.8 (10% disagree)   2.8 (25%)
+OpenViVQA (dev; test answers withheld)     3545            1.6      1.5 (10% disagree)   2.4 (25%)
+n = 100                                     100            9.8      8.9 (10% disagree)  14.0 (25%)
+n = 400                                     400            4.9      4.4 (10% disagree)   7.0 (25%)

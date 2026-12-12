@@ -1,0 +1,79 @@
+{
+  "benchmark": "viocrvqa",
+  "split": "test",
+  "text_items": 18601,
+  "answers": 18601,
+  "non_nfc_items": 44,
+  "question_answer_clash": 0,
+  "invalid_syllable_share": 0.08605316196566315,
+  "tone": {
+    "words_with_both_spellings": 7,
+    "items_using_such_a_word": 434,
+    "items_lost": 35,
+    "top_words": [
+      {
+        "hóa": 192,
+        "hoá": 22
+      },
+      {
+        "thùy": 84,
+        "thuỳ": 2
+      },
+      {
+        "thủy": 64,
+        "thuỷ": 4
+      },
+      {
+        "thúy": 27,
+        "thuý": 2
+      },
+      {
+        "khỏe": 22,
+        "khoẻ": 3
+      }
+    ]
+  },
+  "iy": {
+    "words_with_both_spellings": 20,
+    "items_using_such_a_word": 1592,
+    "items_lost": 198,
+    "top_words": [
+      {
+        "kỹ": 549,
+        "kĩ": 32
+      },
+      {
+        "mỹ": 262,
+        "mĩ": 9
+      },
+      {
+        "lý": 191,
+        "lí": 45
+      },
+      {
+        "kỳ": 73,
+        "kì": 34
+      },
+      {
+        "ký": 67,
+        "kí": 7
+      }
+    ]
+  },
+  "ceiling_loss": {
+    "tone": 0.001881619267781302,
+    "iy": 0.010644589000591367,
+    "nfc": 0.002365464222353637,
+    "any_spelling": 0.012526208268372668
+  },
+  "examples": {
+    "clash": [],
+    "non_nfc": [
+      "viocrvqa/test/10840",
+      "viocrvqa/test/11326",
+      "viocrvqa/test/11328",
+      "viocrvqa/test/15808",
+      "viocrvqa/test/15847"
+    ]
+  }
+}

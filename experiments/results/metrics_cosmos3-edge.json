@@ -1,0 +1,239 @@
+{
+  "run": "cosmos3-edge",
+  "model": "nvidia/Cosmos3-Edge",
+  "lang": "vi",
+  "started": "2026-12-09T11:01:17+00:00",
+  "finished": "2026-12-09T11:59:30+00:00",
+  "benchmarks": [
+    {
+      "benchmark": "vmmu",
+      "title": "VMMU (ViExam), single-question exam images",
+      "items": 100,
+      "answered": 100,
+      "errors": 0,
+      "missing": 0,
+      "primary": {
+        "metric": "accuracy",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.22,
+        "official_low": 0.14,
+        "official_high": 0.3,
+        "fair": 0.22,
+        "fair_low": 0.14,
+        "fair_high": 0.3
+      },
+      "ladders": {},
+      "by_task": {
+        "choice": {
+          "n": 100,
+          "official": 0.22,
+          "fair": 0.22,
+          "parsed": 1.0
+        }
+      },
+      "language": {
+        "checked": 0,
+        "vi": null,
+        "mixed": null,
+        "en": null,
+        "other_script": null,
+        "foreign_word_share": null,
+        "any_leak": 0.0
+      },
+      "diacritic_only_errors": {
+        "count": 0,
+        "of_wrong": 0
+      },
+      "latency": {
+        "p50_s": 2.797,
+        "p95_s": 14.427,
+        "output_tokens_median": 1.0
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0
+      },
+      "split": "full_vqa"
+    },
+    {
+      "benchmark": "viinfographicvqa",
+      "title": "ViInfographicVQA (single image, test)",
+      "items": 100,
+      "answered": 100,
+      "errors": 0,
+      "missing": 0,
+      "primary": {
+        "metric": "anls",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.2356732502545179,
+        "official_low": 0.16495331686383527,
+        "official_high": 0.3089042689990496,
+        "fair": 0.19077737606390544,
+        "fair_low": 0.12312742969396197,
+        "fair_high": 0.26579672029360774
+      },
+      "ladders": {
+        "anls": {
+          "raw": 0.14132595369500264,
+          "nfc": 0.14132595369500264,
+          "basic": 0.19077737606390544,
+          "tone": 0.19077737606390544,
+          "iy": 0.19077737606390544,
+          "number": 0.19077737606390544,
+          "fold": 0.19307555611434143
+        },
+        "exact": {
+          "raw": 0.04,
+          "nfc": 0.04,
+          "basic": 0.11,
+          "tone": 0.11,
+          "iy": 0.11,
+          "number": 0.11,
+          "fold": 0.12
+        },
+        "f1": {
+          "raw": 0.09172929435545535,
+          "nfc": 0.09172929435545535,
+          "basic": 0.23864730934699963,
+          "tone": 0.23864730934699963,
+          "iy": 0.23864730934699963,
+          "number": 0.23864730934699963,
+          "fold": 0.2509087128557716
+        },
+        "substring": {
+          "raw": 0.09,
+          "nfc": 0.09,
+          "basic": 0.15,
+          "tone": 0.15,
+          "iy": 0.15,
+          "number": 0.15,
+          "fold": 0.16
+        }
+      },
+      "by_task": {
+        "short": {
+          "n": 100,
+          "official": 0.2356732502545179,
+          "fair": 0.19077737606390544,
+          "parsed": null
+        }
+      },
+      "language": {
+        "checked": 62,
+        "vi": 0.7419354838709677,
+        "mixed": 0.0,
+        "en": 0.04838709677419355,
+        "other_script": 0.0,
+        "foreign_word_share": 0.02453709677419355,
+        "any_leak": 0.0
+      },
+      "diacritic_only_errors": {
+        "count": 1,
+        "of_wrong": 89
+      },
+      "latency": {
+        "p50_s": 7.577,
+        "p95_s": 66.673,
+        "output_tokens_median": 5.0
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0
+      },
+      "split": "single_test"
+    },
+    {
+      "benchmark": "mtvqa-vi",
+      "title": "MTVQA, Vietnamese test subset",
+      "items": 50,
+      "answered": 50,
+      "errors": 0,
+      "missing": 0,
+      "primary": {
+        "metric": "substring",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.06,
+        "official_low": 0.0,
+        "official_high": 0.14,
+        "fair": 0.08,
+        "fair_low": 0.02,
+        "fair_high": 0.16
+      },
+      "ladders": {
+        "anls": {
+          "raw": 0.21198401837111513,
+          "nfc": 0.21198401837111513,
+          "basic": 0.2298813528579936,
+          "tone": 0.2298813528579936,
+          "iy": 0.2298813528579936,
+          "number": 0.2332146861913269,
+          "fold": 0.23681621875837672
+        },
+        "exact": {
+          "raw": 0.04,
+          "nfc": 0.04,
+          "basic": 0.04,
+          "tone": 0.04,
+          "iy": 0.04,
+          "number": 0.06,
+          "fold": 0.06
+        },
+        "f1": {
+          "raw": 0.12315384615384616,
+          "nfc": 0.12315384615384616,
+          "basic": 0.1618808118595353,
+          "tone": 0.1618808118595353,
+          "iy": 0.1618808118595353,
+          "number": 0.18188081185953525,
+          "fold": 0.20415353913226256
+        },
+        "substring": {
+          "raw": 0.04,
+          "nfc": 0.04,
+          "basic": 0.06,
+          "tone": 0.06,
+          "iy": 0.06,
+          "number": 0.08,
+          "fold": 0.08
+        }
+      },
+      "by_task": {
+        "short": {
+          "n": 50,
+          "official": 0.06,
+          "fair": 0.08,
+          "parsed": null
+        }
+      },
+      "language": {
+        "checked": 30,
+        "vi": 0.7666666666666667,
+        "mixed": 0.0,
+        "en": 0.0,
+        "other_script": 0.0,
+        "foreign_word_share": 0.03564333333333334,
+        "any_leak": 0.0
+      },
+      "diacritic_only_errors": {
+        "count": 0,
+        "of_wrong": 46
+      },
+      "latency": {
+        "p50_s": 12.726,
+        "p95_s": 72.863,
+        "output_tokens_median": 6.0
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0
+      },
+      "split": "test"
+    }
+  ]
+}

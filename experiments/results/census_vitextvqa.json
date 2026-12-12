@@ -1,0 +1,63 @@
+{
+  "benchmark": "vitextvqa",
+  "split": "test",
+  "text_items": 10028,
+  "answers": 10028,
+  "non_nfc_items": 0,
+  "question_answer_clash": 1,
+  "invalid_syllable_share": 0.15911141532621884,
+  "tone": {
+    "words_with_both_spellings": 1,
+    "items_using_such_a_word": 87,
+    "items_lost": 1,
+    "top_words": [
+      {
+        "hóa": 86,
+        "hoá": 1
+      }
+    ]
+  },
+  "iy": {
+    "words_with_both_spellings": 14,
+    "items_using_such_a_word": 267,
+    "items_lost": 42,
+    "top_words": [
+      {
+        "lý": 54,
+        "lí": 3
+      },
+      {
+        "mỹ": 54,
+        "mĩ": 1
+      },
+      {
+        "mì": 22,
+        "mỳ": 6
+      },
+      {
+        "kỳ": 16,
+        "kì": 3
+      },
+      {
+        "ký": 15,
+        "kí": 3
+      }
+    ]
+  },
+  "ceiling_loss": {
+    "tone": 9.972078181092939e-05,
+    "iy": 0.004188272836059034,
+    "nfc": 0.0,
+    "any_spelling": 0.004287993617869964
+  },
+  "examples": {
+    "clash": [
+      {
+        "id": "vitextvqa/test/17965",
+        "question_word": "kỉ",
+        "answer_word": "kỷ"
+      }
+    ],
+    "non_nfc": []
+  }
+}

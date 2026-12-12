@@ -1,0 +1,70 @@
+[project]
+name = "vieval"
+dynamic = ["version"]      # one source: __version__ in vieval/__init__.py
+description = "Evaluate vision-language models in Vietnamese, offline, on any OpenAI-compatible endpoint"
+readme = "README.md"
+license = "Apache-2.0"     # SPDX (PEP 639); the third parties' notices are in NOTICE.md
+license-files = ["LICENSE", "NOTICE.md"]
+requires-python = ">=3.10"
+dependencies = []          # the evaluation side runs on the standard library alone
+
+[project.optional-dependencies]
+prepare = ["datasets>=3.0", "pillow>=10.0", "huggingface_hub>=0.24"]   # connected side: download public sets
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+vieval = "vieval.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]   # 77 reads project.license as an SPDX expression and license-files
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = {attr = "vieval.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["vieval*"]
+
+[tool.setuptools.package-data]
+vieval = ["static/*"]          # the web app's page, script and stylesheet: the package serves them itself
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+# Lint and format: `uvx ruff@0.17.6 check .` and `uvx ruff@0.17.6 format --check .` (CI runs both).
+[tool.ruff]
+line-length = 120
+target-version = "py310"          # the floor requires-python promises: no 3.11+ syntax
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "PLE"]
+ignore = [
+    "E501",     # the formatter owns line length; what it leaves long is a string or a URL
+    "S311",     # random drives retry jitter and seeded subsets, never a secret (secrets does those)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S"]                          # asserts, fake tokens, subprocesses and 0.0.0.0 are the tests' job
+"gym/**/tests/**" = ["S"]
+"experiments/**" = ["S"]                    # GPU-side scripts the operator runs by hand
+"docs/teaser/**" = ["S"]                    # the teaser builder starts `vieval serve` and a browser, on this machine
+
+[tool.ruff.format]
+quote-style = "double"
+
+# Types: `uvx mypy@2.4.1` from the repository root (CI runs it).
+[tool.mypy]
+python_version = "3.10"
+files = ["vieval"]
+check_untyped_defs = true                   # most functions are unannotated: check their bodies anyway
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unreachable = false
+
+[[tool.mypy.overrides]]
+# The connected side's optional extra (`pip install "./vieval-<version>-py3-none-any.whl[prepare]"`): not installed
+# where the types are checked.
+module = ["datasets", "datasets.*", "huggingface_hub", "huggingface_hub.*", "PIL", "PIL.*"]
+ignore_missing_imports = true

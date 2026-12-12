@@ -1,0 +1,19 @@
+
+mtvqa-vi: 50 common items (qwen3-vl-2b, qwen3-vl-4b, cosmos3-edge)
+  qwen3-vl-2b   official  28.0  fair  32.0 [20-46]  vi  76.7% (n=30) other-script 0  diacritic-only 5  median tokens 8
+  qwen3-vl-4b   official  38.0  fair  42.0 [28-56]  vi  73.3% (n=30) other-script 0  diacritic-only 2  median tokens 7
+  cosmos3-edge  official   6.0  fair   8.0 [2-16]  vi  76.7% (n=30) other-script 0  diacritic-only 0  median tokens 6
+
+viinfographicvqa: 100 common items (qwen3-vl-2b, qwen3-vl-4b, cosmos3-edge)
+  qwen3-vl-2b   official  48.2  fair  45.3 [36-55]  vi  83.9% (n=62) other-script 0  diacritic-only 0  median tokens 6
+  qwen3-vl-4b   official  57.2  fair  51.9 [42-61]  vi  85.5% (n=62) other-script 0  diacritic-only 1  median tokens 6
+  cosmos3-edge  official  23.6  fair  19.1 [12-27]  vi  74.2% (n=62) other-script 0  diacritic-only 1  median tokens 5
+
+vmmu: 100 common items (qwen3-vl-2b, qwen3-vl-4b, cosmos3-edge)
+  qwen3-vl-2b   official  24.0  fair  24.0 [15-33]  vi   nan% (n=0) other-script 0  diacritic-only 0  median tokens 1
+  qwen3-vl-4b   official  23.0  fair  23.0 [15-31]  vi   nan% (n=0) other-script 0  diacritic-only 0  median tokens 1
+  cosmos3-edge  official  22.0  fair  22.0 [14-30]  vi   nan% (n=0) other-script 0  diacritic-only 0  median tokens 1
+
+openvivqa-dev: 150 common items (qwen3-vl-2b, qwen3-vl-4b)
+  qwen3-vl-2b   official  46.2  fair  46.2 [42-51]  vi  98.6% (n=141) other-script 0  diacritic-only 1  median tokens 18
+  qwen3-vl-4b   official  38.2  fair  38.2 [34-43]  vi  99.3% (n=141) other-script 1  diacritic-only 1  median tokens 41

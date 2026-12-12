@@ -1,0 +1,402 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "items_per_benchmark": 500,
+  "seed": 2026,
+  "pairs": {
+    "gym_vs_vieval": {
+      "a": "2b-vieval-match",
+      "b": "2b-gym-file",
+      "what": "the same requests (file://, no constraint, thinking off) through vieval run and through Gym",
+      "benchmarks": {
+        "mtvqa-vi": {
+          "items": 500,
+          "same_answer": 0.92,
+          "same_fair_score": 0.992,
+          "a": {
+            "official": 0.274,
+            "fair": 0.324
+          },
+          "b": {
+            "official": 0.27,
+            "fair": 0.324
+          },
+          "b_minus_a_fair": 0.0
+        },
+        "openvivqa-dev": {
+          "items": 500,
+          "same_answer": 0.876,
+          "same_fair_score": 0.902,
+          "a": {
+            "official": 0.46895161033714317,
+            "fair": 0.4690728224583553
+          },
+          "b": {
+            "official": 0.46802327912960007,
+            "fair": 0.46814449125081214
+          },
+          "b_minus_a_fair": -0.0009
+        },
+        "viinfographicvqa": {
+          "items": 500,
+          "same_answer": 0.942,
+          "same_fair_score": 0.978,
+          "a": {
+            "official": 0.5658635825221848,
+            "fair": 0.5070047281466936
+          },
+          "b": {
+            "official": 0.5712190679520462,
+            "fair": 0.5110860903102622
+          },
+          "b_minus_a_fair": 0.0041
+        },
+        "vmmu": {
+          "items": 500,
+          "same_answer": 0.216,
+          "same_fair_score": 0.922,
+          "a": {
+            "official": 0.178,
+            "fair": 0.196
+          },
+          "b": {
+            "official": 0.154,
+            "fair": 0.166
+          },
+          "b_minus_a_fair": -0.03
+        }
+      }
+    },
+    "gym_vs_2026_12_09": {
+      "a": "BASELINE",
+      "b": "2b-gym-file",
+      "what": "the Gym run against the 2026-12-09 baseline (base64, choice constraint, thinking unset)",
+      "benchmarks": {
+        "mtvqa-vi": {
+          "items": 500,
+          "same_answer": 0.932,
+          "same_fair_score": 0.996,
+          "a": {
+            "official": 0.274,
+            "fair": 0.328
+          },
+          "b": {
+            "official": 0.27,
+            "fair": 0.324
+          },
+          "b_minus_a_fair": -0.004
+        },
+        "openvivqa-dev": {
+          "items": 500,
+          "same_answer": 0.866,
+          "same_fair_score": 0.9,
+          "a": {
+            "official": 0.46826203563615637,
+            "fair": 0.4683832477573685
+          },
+          "b": {
+            "official": 0.46802327912960007,
+            "fair": 0.46814449125081214
+          },
+          "b_minus_a_fair": -0.0002
+        },
+        "viinfographicvqa": {
+          "items": 500,
+          "same_answer": 0.954,
+          "same_fair_score": 0.98,
+          "a": {
+            "official": 0.5661503273533953,
+            "fair": 0.5023246371517338
+          },
+          "b": {
+            "official": 0.5712190679520462,
+            "fair": 0.5110860903102622
+          },
+          "b_minus_a_fair": 0.0088
+        },
+        "vmmu": {
+          "items": 500,
+          "same_answer": 0.0,
+          "same_fair_score": 0.662,
+          "a": {
+            "official": 0.28,
+            "fair": 0.28
+          },
+          "b": {
+            "official": 0.154,
+            "fair": 0.166
+          },
+          "b_minus_a_fair": -0.114
+        }
+      }
+    },
+    "vieval_vs_2026_12_09": {
+      "a": "BASELINE",
+      "b": "2b-vieval-match",
+      "what": "vieval run as the Gym rows ask against the baseline",
+      "benchmarks": {
+        "mtvqa-vi": {
+          "items": 500,
+          "same_answer": 0.902,
+          "same_fair_score": 0.988,
+          "a": {
+            "official": 0.274,
+            "fair": 0.328
+          },
+          "b": {
+            "official": 0.274,
+            "fair": 0.324
+          },
+          "b_minus_a_fair": -0.004
+        },
+        "openvivqa-dev": {
+          "items": 500,
+          "same_answer": 0.864,
+          "same_fair_score": 0.898,
+          "a": {
+            "official": 0.46826203563615637,
+            "fair": 0.4683832477573685
+          },
+          "b": {
+            "official": 0.46895161033714317,
+            "fair": 0.4690728224583553
+          },
+          "b_minus_a_fair": 0.0007
+        },
+        "viinfographicvqa": {
+          "items": 500,
+          "same_answer": 0.944,
+          "same_fair_score": 0.984,
+          "a": {
+            "official": 0.5661503273533953,
+            "fair": 0.5023246371517338
+          },
+          "b": {
+            "official": 0.5658635825221848,
+            "fair": 0.5070047281466936
+          },
+          "b_minus_a_fair": 0.0047
+        },
+        "vmmu": {
+          "items": 500,
+          "same_answer": 0.0,
+          "same_fair_score": 0.672,
+          "a": {
+            "official": 0.28,
+            "fair": 0.28
+          },
+          "b": {
+            "official": 0.178,
+            "fair": 0.196
+          },
+          "b_minus_a_fair": -0.084
+        }
+      }
+    },
+    "vieval_again_vs_2026_12_09": {
+      "a": "BASELINE",
+      "b": "2b-vieval-default",
+      "what": "vieval run with the baseline's own settings, a day later: the run-to-run floor",
+      "benchmarks": {
+        "mtvqa-vi": {
+          "items": 500,
+          "same_answer": 0.93,
+          "same_fair_score": 0.994,
+          "a": {
+            "official": 0.274,
+            "fair": 0.328
+          },
+          "b": {
+            "official": 0.272,
+            "fair": 0.326
+          },
+          "b_minus_a_fair": -0.002
+        },
+        "openvivqa-dev": {
+          "items": 500,
+          "same_answer": 0.882,
+          "same_fair_score": 0.918,
+          "a": {
+            "official": 0.46826203563615637,
+            "fair": 0.4683832477573685
+          },
+          "b": {
+            "official": 0.46835695232549085,
+            "fair": 0.468478164446703
+          },
+          "b_minus_a_fair": 0.0001
+        },
+        "viinfographicvqa": {
+          "items": 500,
+          "same_answer": 0.954,
+          "same_fair_score": 0.976,
+          "a": {
+            "official": 0.5661503273533953,
+            "fair": 0.5023246371517338
+          },
+          "b": {
+            "official": 0.5696713564187651,
+            "fair": 0.5085600999726433
+          },
+          "b_minus_a_fair": 0.0062
+        },
+        "vmmu": {
+          "items": 500,
+          "same_answer": 0.994,
+          "same_fair_score": 0.998,
+          "a": {
+            "official": 0.28,
+            "fair": 0.28
+          },
+          "b": {
+            "official": 0.278,
+            "fair": 0.278
+          },
+          "b_minus_a_fair": -0.002
+        }
+      }
+    },
+    "gym_vs_vieval_structured": {
+      "a": "2b-vieval-vmmu-structured",
+      "b": "2b-gym-vmmu-structured",
+      "what": "VMMU with vieval's choice constraint on both sides (vieval export-gym --structured)",
+      "benchmarks": {
+        "vmmu": {
+          "items": 500,
+          "same_answer": 0.998,
+          "same_fair_score": 1.0,
+          "a": {
+            "official": 0.282,
+            "fair": 0.282
+          },
+          "b": {
+            "official": 0.282,
+            "fair": 0.282
+          },
+          "b_minus_a_fair": 0.0
+        }
+      }
+    },
+    "gym_structured_vs_2026_12_09": {
+      "a": "BASELINE",
+      "b": "2b-gym-vmmu-structured",
+      "what": "the constrained Gym VMMU run against the baseline",
+      "benchmarks": {
+        "vmmu": {
+          "items": 500,
+          "same_answer": 0.994,
+          "same_fair_score": 0.998,
+          "a": {
+            "official": 0.28,
+            "fair": 0.28
+          },
+          "b": {
+            "official": 0.282,
+            "fair": 0.282
+          },
+          "b_minus_a_fair": 0.002
+        }
+      }
+    },
+    "gym_data_vs_file": {
+      "a": "2b-gym-file2",
+      "b": "2b-gym-data",
+      "what": "(a) the same Gym rows with data: URLs against file://, back to back",
+      "benchmarks": {
+        "mtvqa-vi": {
+          "items": 500,
+          "same_answer": 0.922,
+          "same_fair_score": 0.994,
+          "a": {
+            "official": 0.27,
+            "fair": 0.322
+          },
+          "b": {
+            "official": 0.266,
+            "fair": 0.32
+          },
+          "b_minus_a_fair": -0.002
+        },
+        "viinfographicvqa": {
+          "items": 500,
+          "same_answer": 0.948,
+          "same_fair_score": 0.99,
+          "a": {
+            "official": 0.569251220842873,
+            "fair": 0.5081051944007121
+          },
+          "b": {
+            "official": 0.5657254746458033,
+            "fair": 0.5054345589411319
+          },
+          "b_minus_a_fair": -0.0027
+        }
+      }
+    },
+    "gym_file_twice": {
+      "a": "2b-gym-file",
+      "b": "2b-gym-file2",
+      "what": "two Gym runs of the same file:// rows",
+      "benchmarks": {
+        "mtvqa-vi": {
+          "items": 500,
+          "same_answer": 0.904,
+          "same_fair_score": 0.994,
+          "a": {
+            "official": 0.27,
+            "fair": 0.324
+          },
+          "b": {
+            "official": 0.27,
+            "fair": 0.322
+          },
+          "b_minus_a_fair": -0.002
+        },
+        "viinfographicvqa": {
+          "items": 500,
+          "same_answer": 0.938,
+          "same_fair_score": 0.98,
+          "a": {
+            "official": 0.5712190679520462,
+            "fair": 0.5110860903102622
+          },
+          "b": {
+            "official": 0.569251220842873,
+            "fair": 0.5081051944007121
+          },
+          "b_minus_a_fair": -0.003
+        }
+      }
+    },
+    "uses_reasoning_parser_false_vs_default": {
+      "a": "2b-gym-file",
+      "b": "2b-gym-noparser",
+      "what": "(c) vllm_model's uses_reasoning_parser false against the default true, vLLM without a reasoning parser",
+      "benchmarks": {
+        "mtvqa-vi": {
+          "items": 500,
+          "same_answer": 0.928,
+          "same_fair_score": 0.994,
+          "a": {
+            "official": 0.27,
+            "fair": 0.324
+          },
+          "b": {
+            "official": 0.272,
+            "fair": 0.326
+          },
+          "b_minus_a_fair": 0.002
+        }
+      }
+    }
+  },
+  "two_repeats_in_one_gym_run": {
+    "benchmark": "mtvqa-vi",
+    "tasks": 500,
+    "same_answer": 0.966,
+    "same_reward": 0.994,
+    "mean_reward": [
+      0.324,
+      0.33
+    ]
+  }
+}

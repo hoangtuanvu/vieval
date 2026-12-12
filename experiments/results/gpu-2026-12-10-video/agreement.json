@@ -1,0 +1,87 @@
+[
+  {
+    "pair": "file vs base64 (4B)",
+    "a": "qwen3-vl-4b-tar-en-test",
+    "b": "qwen3-vl-4b-tar-en-test-base64",
+    "items_both_answered": 948,
+    "same_answer": 0.6224,
+    "same_answer_by_task": {
+      "choice": 1.0,
+      "open": 0.4367,
+      "temporal": 0.9747,
+      "yes_no": 1.0
+    },
+    "same_score": 0.6403,
+    "fair_a": 36.68,
+    "fair_b": 36.61,
+    "fair_b_minus_a": -0.06
+  },
+  {
+    "pair": "file vs http (4B)",
+    "a": "qwen3-vl-4b-tar-en-test",
+    "b": "qwen3-vl-4b-tar-en-test-http",
+    "items_both_answered": 948,
+    "same_answer": 0.6086,
+    "same_answer_by_task": {
+      "choice": 1.0,
+      "open": 0.4146,
+      "temporal": 0.9873,
+      "yes_no": 1.0
+    },
+    "same_score": 0.6245,
+    "fair_a": 36.68,
+    "fair_b": 36.51,
+    "fair_b_minus_a": -0.16
+  },
+  {
+    "pair": "file vs file again (4B)",
+    "a": "qwen3-vl-4b-tar-en-test",
+    "b": "qwen3-vl-4b-tar-en-test-repeat",
+    "items_both_answered": 948,
+    "same_answer": 0.615,
+    "same_answer_by_task": {
+      "choice": 1.0,
+      "open": 0.4272,
+      "temporal": 0.9747,
+      "yes_no": 0.9937
+    },
+    "same_score": 0.6255,
+    "fair_a": 36.68,
+    "fair_b": 36.6,
+    "fair_b_minus_a": -0.08
+  },
+  {
+    "pair": "vieval run vs NeMo Gym (2B)",
+    "a": "qwen3-vl-2b-tar-en-test",
+    "b": "qwen3-vl-2b-tar-en-test-gym",
+    "items_both_answered": 948,
+    "same_answer": 0.7226,
+    "same_answer_by_task": {
+      "choice": 1.0,
+      "open": 0.587,
+      "temporal": 0.9747,
+      "yes_no": 1.0
+    },
+    "same_score": 0.7384,
+    "fair_a": 37.37,
+    "fair_b": 37.38,
+    "fair_b_minus_a": 0.01
+  },
+  {
+    "pair": "structured vs free text (2B)",
+    "a": "qwen3-vl-2b-tar-en-test",
+    "b": "qwen3-vl-2b-tar-en-test-none",
+    "items_both_answered": 948,
+    "same_answer": 0.6192,
+    "same_answer_by_task": {
+      "choice": 0.6709,
+      "open": 0.5949,
+      "temporal": 0.0,
+      "yes_no": 1.0
+    },
+    "same_score": 0.7321,
+    "fair_a": 37.37,
+    "fair_b": 37.16,
+    "fair_b_minus_a": -0.21
+  }
+]

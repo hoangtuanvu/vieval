@@ -1,0 +1,39 @@
+# ViInfographicVQA (single image, test split), scored by vieval: the vieval_vqa verifier with simple_agent.
+# prepare.py writes the rows: vieval's own preparation at a pinned revision, vieval's prompts, exported by
+# vieval.gymio. The prompts are in the rows (prompt_source: prepared).
+viinfographicvqa_resources_server:
+  resources_servers:
+    vieval_vqa:
+      entrypoint: app.py
+      domain: knowledge
+      verified: false
+      description: ViInfographicVQA single-image test split (infographics) scored by vieval
+      reward_mode: eval
+      datasets:
+      - name: viinfographicvqa
+        type: benchmark
+        jsonl_fpath: benchmarks/viinfographicvqa/data/viinfographicvqa_benchmark.jsonl
+        prepare_script: benchmarks/viinfographicvqa/prepare.py
+        prepare_dependencies: ["datasets>=3.0", "pillow>=10.0", "huggingface_hub>=0.24"]
+        num_repeats: 1
+      - name: example
+        type: example
+        jsonl_fpath: benchmarks/viinfographicvqa/data/example.jsonl
+viinfographicvqa_agent:
+  responses_api_agents:
+    simple_agent:
+      entrypoint: app.py
+      max_steps: 1
+      resources_server:
+        type: resources_servers
+        name: viinfographicvqa_resources_server
+      model_server:
+        type: responses_api_models
+        name: policy_model
+viinfographicvqa_environment_server:
+  environment_servers:
+    legacy_agent:
+      entrypoint: app.py
+      agent_server:
+        type: responses_api_agents
+        name: viinfographicvqa_agent

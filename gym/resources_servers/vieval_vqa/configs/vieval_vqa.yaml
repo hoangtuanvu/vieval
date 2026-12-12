@@ -1,0 +1,38 @@
+# vieval_vqa: vieval's Vietnamese VQA scoring as a NeMo Gym verifier, paired with simple_agent on the
+# synthetic example rows. Each benchmark under gym/benchmarks/ wires its own instances.
+#
+#   cd gym && gym env start --resources-server vieval_vqa --search-dir . --model-type vllm_model ...
+#   gym eval run --no-serve --agent vieval_vqa_simple_agent \
+#       --input resources_servers/vieval_vqa/data/example.jsonl --output results/vieval_vqa_example.jsonl
+vieval_vqa_resources_server:
+  resources_servers:
+    vieval_vqa:
+      entrypoint: app.py
+      domain: knowledge
+      verified: false
+      description: Vietnamese visual question answering scored by vieval (official and fair scores, language fidelity)
+      # eval: the fair primary score; official: the benchmark's own scorer as written;
+      # train: the fair score of a metric that never pays for containment. fold is never a reward.
+      reward_mode: eval
+vieval_vqa_simple_agent:
+  responses_api_agents:
+    simple_agent:
+      entrypoint: app.py
+      max_steps: 1
+      resources_server:
+        type: resources_servers
+        name: vieval_vqa_resources_server
+      model_server:
+        type: responses_api_models
+        name: policy_model
+      datasets:
+      - name: example
+        type: example
+        jsonl_fpath: resources_servers/vieval_vqa/data/example.jsonl
+vieval_vqa_environment_server:
+  environment_servers:
+    legacy_agent:
+      entrypoint: app.py
+      agent_server:
+        type: responses_api_agents
+        name: vieval_vqa_simple_agent

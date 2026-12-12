@@ -1,0 +1,389 @@
+{
+  "format": 1,
+  "run": "full-qwen3-vl-4b",
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "lang": "vi",
+  "started": "2026-12-10T04:27:56+00:00",
+  "finished": "2026-12-10T04:36:44+00:00",
+  "status": "complete",
+  "items": 8326,
+  "answered": 8326,
+  "errors": 0,
+  "missing": 0,
+  "provenance": {
+    "checked": 4,
+    "changed": []
+  },
+  "benchmarks": [
+    {
+      "benchmark": "mtvqa-vi",
+      "title": "MTVQA, Vietnamese test subset",
+      "items": 884,
+      "answered": 884,
+      "errors": 0,
+      "missing": 0,
+      "status": "complete",
+      "references": "complete",
+      "scored_items": 884,
+      "unscored_items": 0,
+      "left_out": 0,
+      "primary": {
+        "metric": "substring",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.29638009049773756,
+        "official_low": 0.2669683257918552,
+        "official_high": 0.3246606334841629,
+        "fair": 0.3597285067873303,
+        "fair_low": 0.32805429864253394,
+        "fair_high": 0.3914027149321267
+      },
+      "ladders": {
+        "anls": {
+          "raw": 0.46079395920042515,
+          "nfc": 0.4608519705706537,
+          "basic": 0.5295189565562978,
+          "tone": 0.5295189565562978,
+          "iy": 0.5295189565562978,
+          "number": 0.5296059736116405,
+          "fold": 0.5421998570460081
+        },
+        "exact": {
+          "raw": 0.24773755656108598,
+          "nfc": 0.24773755656108598,
+          "basic": 0.3404977375565611,
+          "tone": 0.3404977375565611,
+          "iy": 0.3404977375565611,
+          "number": 0.3404977375565611,
+          "fold": 0.37895927601809953
+        },
+        "f1": {
+          "raw": 0.4495317698211486,
+          "nfc": 0.4495317698211486,
+          "basic": 0.5680748238570569,
+          "tone": 0.5680748238570569,
+          "iy": 0.5680748238570569,
+          "number": 0.5688289716700282,
+          "fold": 0.5942218582934943
+        },
+        "substring": {
+          "raw": 0.26244343891402716,
+          "nfc": 0.26244343891402716,
+          "basic": 0.3597285067873303,
+          "tone": 0.3597285067873303,
+          "iy": 0.3597285067873303,
+          "number": 0.3597285067873303,
+          "fold": 0.4072398190045249
+        }
+      },
+      "by_task": {
+        "short": {
+          "n": 884,
+          "scored": 884,
+          "answered": 884,
+          "official": 0.29638009049773756,
+          "fair": 0.3597285067873303,
+          "parsed": null,
+          "valid": null
+        }
+      },
+      "language": {
+        "checked": 596,
+        "vi": 0.8120805369127517,
+        "mixed": 0.0,
+        "en": 0.03859060402684564,
+        "other_script": 0.0,
+        "foreign_word_share": 0.00724261744966443,
+        "any_leak": 0.0,
+        "as_asked": 0.9526515151515151,
+        "as_asked_checked": 528
+      },
+      "diacritic_only_errors": {
+        "count": 42,
+        "of_wrong": 566
+      },
+      "latency": {
+        "p50_s": 0.258,
+        "p95_s": 0.652,
+        "output_tokens_median": 7.0
+      },
+      "format": {
+        "cut_by_max_tokens": 9,
+        "not_compliant": 0,
+        "unparsed": 0,
+        "invalid": 0,
+        "closed_answered": 0,
+        "parsed": null,
+        "valid": null
+      },
+      "split": "test"
+    },
+    {
+      "benchmark": "viinfographicvqa",
+      "title": "ViInfographicVQA (single image, test)",
+      "items": 1374,
+      "answered": 1374,
+      "errors": 0,
+      "missing": 0,
+      "status": "complete",
+      "references": "complete",
+      "scored_items": 1374,
+      "unscored_items": 0,
+      "left_out": 0,
+      "primary": {
+        "metric": "anls",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.6427893086377418,
+        "official_low": 0.6205114657101966,
+        "official_high": 0.6648332600897836,
+        "fair": 0.5793897300005539,
+        "fair_low": 0.5552801496850747,
+        "fair_high": 0.6034753993850527
+      },
+      "ladders": {
+        "anls": {
+          "raw": 0.48982720182683315,
+          "nfc": 0.48982720182683315,
+          "basic": 0.576939962284124,
+          "tone": 0.5771790706938248,
+          "iy": 0.5771790706938248,
+          "number": 0.5793897300005539,
+          "fold": 0.5833396859536112
+        },
+        "exact": {
+          "raw": 0.25327510917030566,
+          "nfc": 0.25327510917030566,
+          "basic": 0.4781659388646288,
+          "tone": 0.4796215429403202,
+          "iy": 0.4796215429403202,
+          "number": 0.4861717612809316,
+          "fold": 0.4978165938864629
+        },
+        "f1": {
+          "raw": 0.41937457420567875,
+          "nfc": 0.41937457420567875,
+          "basic": 0.6599958944037725,
+          "tone": 0.6606974286267172,
+          "iy": 0.6607476218707066,
+          "number": 0.6672978402113179,
+          "fold": 0.6727458048923194
+        },
+        "substring": {
+          "raw": 0.29694323144104806,
+          "nfc": 0.29694323144104806,
+          "basic": 0.5262008733624454,
+          "tone": 0.5283842794759825,
+          "iy": 0.5283842794759825,
+          "number": 0.5356622998544396,
+          "fold": 0.5487627365356623
+        }
+      },
+      "by_task": {
+        "short": {
+          "n": 1374,
+          "scored": 1374,
+          "answered": 1374,
+          "official": 0.6427893086377418,
+          "fair": 0.5793897300005539,
+          "parsed": null,
+          "valid": null
+        }
+      },
+      "language": {
+        "checked": 696,
+        "vi": 0.8979885057471264,
+        "mixed": 0.0,
+        "en": 0.007183908045977011,
+        "other_script": 0.0,
+        "foreign_word_share": 9.295977011494252e-05,
+        "any_leak": 0.0,
+        "as_asked": 0.9850523168908819,
+        "as_asked_checked": 669
+      },
+      "diacritic_only_errors": {
+        "count": 16,
+        "of_wrong": 706
+      },
+      "latency": {
+        "p50_s": 0.202,
+        "p95_s": 0.59,
+        "output_tokens_median": 6.0
+      },
+      "format": {
+        "cut_by_max_tokens": 2,
+        "not_compliant": 0,
+        "unparsed": 0,
+        "invalid": 0,
+        "closed_answered": 0,
+        "parsed": null,
+        "valid": null
+      },
+      "split": "single_test"
+    },
+    {
+      "benchmark": "vmmu",
+      "title": "VMMU (ViExam), single-question exam images",
+      "items": 2523,
+      "answered": 2523,
+      "errors": 0,
+      "missing": 0,
+      "status": "complete",
+      "references": "complete",
+      "scored_items": 2523,
+      "unscored_items": 0,
+      "left_out": 0,
+      "primary": {
+        "metric": "accuracy",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.3103448275862069,
+        "official_low": 0.2925089179548157,
+        "official_high": 0.3277843836702338,
+        "fair": 0.3103448275862069,
+        "fair_low": 0.2925089179548157,
+        "fair_high": 0.3277843836702338
+      },
+      "ladders": {},
+      "by_task": {
+        "choice": {
+          "n": 2523,
+          "scored": 2523,
+          "answered": 2523,
+          "official": 0.3103448275862069,
+          "fair": 0.3103448275862069,
+          "parsed": 1.0,
+          "valid": 0.8549346016646849
+        }
+      },
+      "language": {
+        "checked": 0,
+        "vi": null,
+        "mixed": null,
+        "en": null,
+        "other_script": null,
+        "foreign_word_share": null,
+        "any_leak": 0.0,
+        "as_asked": null,
+        "as_asked_checked": 0
+      },
+      "diacritic_only_errors": {
+        "count": 0,
+        "of_wrong": 0
+      },
+      "latency": {
+        "p50_s": 0.338,
+        "p95_s": 0.431,
+        "output_tokens_median": 2
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0,
+        "invalid": 366,
+        "closed_answered": 2523,
+        "parsed": 1.0,
+        "valid": 0.8549346016646849
+      },
+      "split": "full_vqa"
+    },
+    {
+      "benchmark": "openvivqa-dev",
+      "title": "OpenViVQA (dev; test answers withheld)",
+      "items": 3545,
+      "answered": 3545,
+      "errors": 0,
+      "missing": 0,
+      "status": "complete",
+      "references": "complete",
+      "scored_items": 3545,
+      "unscored_items": 0,
+      "left_out": 0,
+      "primary": {
+        "metric": "f1",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.3858747661612406,
+        "official_low": 0.37615171839440975,
+        "official_high": 0.3953991547520148,
+        "fair": 0.3865475479187934,
+        "fair_low": 0.3769367233010647,
+        "fair_high": 0.39624227097068937
+      },
+      "ladders": {
+        "contains": {
+          "raw": 0.018335684062059238,
+          "nfc": 0.01861777150916784,
+          "basic": 0.2386459802538787,
+          "tone": 0.2397743300423131,
+          "iy": 0.24062059238363892,
+          "number": 0.24231311706629055,
+          "fold": 0.2623413258110014
+        },
+        "exact": {
+          "raw": 0.0,
+          "nfc": 0.0,
+          "basic": 0.04992947813822285,
+          "tone": 0.05021156558533145,
+          "iy": 0.05077574047954866,
+          "number": 0.05077574047954866,
+          "fold": 0.05218617771509168
+        },
+        "f1": {
+          "raw": 0.24614234690347242,
+          "nfc": 0.25010576509704213,
+          "basic": 0.3858747661612406,
+          "tone": 0.3861263974636477,
+          "iy": 0.38624456889611886,
+          "number": 0.3865475479187934,
+          "fold": 0.39393284790985633
+        }
+      },
+      "bleu": {
+        "basic": 0.10072754981816893,
+        "number": 0.10089442134102093
+      },
+      "by_task": {
+        "open": {
+          "n": 3545,
+          "scored": 3545,
+          "answered": 3545,
+          "official": 0.3858747661612406,
+          "fair": 0.3865475479187934,
+          "parsed": null,
+          "valid": null
+        }
+      },
+      "language": {
+        "checked": 3383,
+        "vi": 0.9911321312444575,
+        "mixed": 0.0011823825007389892,
+        "en": 0.0,
+        "other_script": 0.007685486254803429,
+        "foreign_word_share": 0.00257907182973692,
+        "any_leak": 0.007334273624823695,
+        "as_asked": 0.9876288659793815,
+        "as_asked_checked": 3395
+      },
+      "diacritic_only_errors": {
+        "count": 5,
+        "of_wrong": 3362
+      },
+      "latency": {
+        "p50_s": 0.62,
+        "p95_s": 1.456,
+        "output_tokens_median": 40
+      },
+      "format": {
+        "cut_by_max_tokens": 734,
+        "not_compliant": 0,
+        "unparsed": 0,
+        "invalid": 0,
+        "closed_answered": 0,
+        "parsed": null,
+        "valid": null
+      },
+      "split": "dev"
+    }
+  ]
+}

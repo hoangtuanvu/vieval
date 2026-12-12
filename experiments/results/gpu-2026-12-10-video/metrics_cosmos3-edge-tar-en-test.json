@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "run": "cosmos3-edge-tar-en-test",
+  "model": "nvidia/Cosmos3-Edge",
+  "lang": "en",
+  "started": "2026-12-10T11:30:03+00:00",
+  "finished": null,
+  "status": "incomplete",
+  "items": 960,
+  "answered": 948,
+  "errors": 12,
+  "missing": 0,
+  "provenance": {
+    "checked": 1,
+    "changed": []
+  },
+  "predictions_sha256": "4529fa8e561bc42295df8f9124127ba7d68e4f4548e7e2dc4dd01d92bdb367ca",
+  "benchmarks": [
+    {
+      "benchmark": "tar-en-test-scored",
+      "title": "TAR-Bench test (en), released references",
+      "items": 960,
+      "answered": 948,
+      "errors": 12,
+      "missing": 0,
+      "status": "incomplete",
+      "references": "complete",
+      "scored_items": 960,
+      "unscored_items": 0,
+      "left_out": 12,
+      "primary": {
+        "metric": "f1",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.3284714030624092,
+        "official_low": 0.30746920744109935,
+        "official_high": 0.3481930154202448,
+        "fair": 0.3284714030624092,
+        "fair_low": 0.30746920744109935,
+        "fair_high": 0.3481930154202448
+      },
+      "ladders": {
+        "contains": {
+          "raw": 0.006329113924050633,
+          "nfc": 0.006329113924050633,
+          "basic": 0.028481012658227847,
+          "tone": 0.028481012658227847,
+          "iy": 0.028481012658227847,
+          "number": 0.028481012658227847,
+          "fold": 0.028481012658227847
+        },
+        "exact": {
+          "raw": 0.006329113924050633,
+          "nfc": 0.006329113924050633,
+          "basic": 0.022151898734177215,
+          "tone": 0.022151898734177215,
+          "iy": 0.022151898734177215,
+          "number": 0.022151898734177215,
+          "fold": 0.022151898734177215
+        },
+        "f1": {
+          "raw": 0.22818356258804096,
+          "nfc": 0.22818356258804096,
+          "basic": 0.25725616691165787,
+          "tone": 0.25725616691165787,
+          "iy": 0.25725616691165787,
+          "number": 0.25725616691165787,
+          "fold": 0.25725616691165787
+        }
+      },
+      "by_task": {
+        "choice": {
+          "n": 80,
+          "scored": 80,
+          "answered": 79,
+          "official": 0.6835443037974683,
+          "fair": 0.6835443037974683,
+          "parsed": 1.0,
+          "valid": 1.0
+        },
+        "open": {
+          "n": 640,
+          "scored": 640,
+          "answered": 632,
+          "official": 0.25725616691165787,
+          "fair": 0.25725616691165787,
+          "parsed": null,
+          "valid": null
+        },
+        "temporal": {
+          "n": 80,
+          "scored": 80,
+          "answered": 79,
+          "official": 0.14943028626577387,
+          "fair": 0.14943028626577387,
+          "parsed": 1.0,
+          "valid": 1.0
+        },
+        "yes_no": {
+          "n": 160,
+          "scored": 160,
+          "answered": 158,
+          "official": 0.5253164556962026,
+          "fair": 0.5253164556962026,
+          "parsed": 1.0,
+          "valid": 1.0
+        }
+      },
+      "language": {
+        "checked": 0,
+        "vi": null,
+        "mixed": null,
+        "en": null,
+        "other_script": null,
+        "foreign_word_share": null,
+        "any_leak": 0.0,
+        "as_asked": 1.0,
+        "as_asked_checked": 421
+      },
+      "diacritic_only_errors": {
+        "count": 0,
+        "of_wrong": 618
+      },
+      "latency": {
+        "p50_s": 3.922,
+        "p95_s": 7.258,
+        "output_tokens_median": 21.0
+      },
+      "format": {
+        "cut_by_max_tokens": 0,
+        "not_compliant": 0,
+        "unparsed": 0,
+        "invalid": 0,
+        "closed_answered": 316,
+        "parsed": 1.0,
+        "valid": 1.0
+      },
+      "split": "test"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "run": "qwen3-vl-8b-tar-en-test",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "lang": "en",
+  "started": "2026-12-10T11:30:41+00:00",
+  "finished": null,
+  "status": "incomplete",
+  "items": 960,
+  "answered": 948,
+  "errors": 12,
+  "missing": 0,
+  "provenance": {
+    "checked": 1,
+    "changed": []
+  },
+  "predictions_sha256": "dbffa6ab1e5a43c67961283d752fa5765f096600a7be02ed13a5d7c5c1b46946",
+  "benchmarks": [
+    {
+      "benchmark": "tar-en-test-scored",
+      "title": "TAR-Bench test (en), released references",
+      "items": 960,
+      "answered": 948,
+      "errors": 12,
+      "missing": 0,
+      "status": "incomplete",
+      "references": "complete",
+      "scored_items": 960,
+      "unscored_items": 0,
+      "left_out": 12,
+      "primary": {
+        "metric": "f1",
+        "official_level": "basic",
+        "fair_level": "number",
+        "official": 0.38754864451331106,
+        "official_low": 0.3690709550906275,
+        "official_high": 0.40607819192889016,
+        "fair": 0.38754864451331106,
+        "fair_low": 0.3690709550906275,
+        "fair_high": 0.40607819192889016
+      },
+      "ladders": {
+        "contains": {
+          "raw": 0.0,
+          "nfc": 0.0,
+          "basic": 0.08386075949367089,
+          "tone": 0.08386075949367089,
+          "iy": 0.08386075949367089,
+          "number": 0.08386075949367089,
+          "fold": 0.08386075949367089
+        },
+        "exact": {
+          "raw": 0.0,
+          "nfc": 0.0,
+          "basic": 0.0,
+          "tone": 0.0,
+          "iy": 0.0,
+          "number": 0.0,
+          "fold": 0.0
+        },
+        "f1": {
+          "raw": 0.28828254051618335,
+          "nfc": 0.28828254051618335,
+          "basic": 0.3299259390419116,
+          "tone": 0.3299259390419116,
+          "iy": 0.3299259390419116,
+          "number": 0.3299259390419116,
+          "fold": 0.3299259390419116
+        }
+      },
+      "by_task": {
+        "choice": {
+          "n": 80,
+          "scored": 80,
+          "answered": 79,
+          "official": 0.6455696202531646,
+          "fair": 0.6455696202531646,
+          "parsed": 1.0,
+          "valid": 1.0
+        },
+        "open": {
+          "n": 640,
+          "scored": 640,
+          "answered": 632,
+          "official": 0.3299259390419116,
+          "fair": 0.3299259390419116,
+          "parsed": null,
+          "valid": null
+        },
+        "temporal": {
+          "n": 80,
+          "scored": 80,
+          "answered": 79,
+          "official": 0.2390243230902631,
+          "fair": 0.2390243230902631,
+          "parsed": 1.0,
+          "valid": 1.0
+        },
+        "yes_no": {
+          "n": 160,
+          "scored": 160,
+          "answered": 158,
+          "official": 0.5632911392405063,
+          "fair": 0.5632911392405063,
+          "parsed": 1.0,
+          "valid": 1.0
+        }
+      },
+      "language": {
+        "checked": 0,
+        "vi": null,
+        "mixed": null,
+        "en": null,
+        "other_script": null,
+        "foreign_word_share": null,
+        "any_leak": 0.0,
+        "as_asked": 0.9983660130718954,
+        "as_asked_checked": 612
+      },
+      "diacritic_only_errors": {
+        "count": 0,
+        "of_wrong": 632
+      },
+      "latency": {
+        "p50_s": 3.6,
+        "p95_s": 16.983,
+        "output_tokens_median": 58.0
+      },
+      "format": {
+        "cut_by_max_tokens": 12,
+        "not_compliant": 0,
+        "unparsed": 0,
+        "invalid": 0,
+        "closed_answered": 316,
+        "parsed": 1.0,
+        "valid": 1.0
+      },
+      "split": "test"
+    }
+  ]
+}
